@@ -2,21 +2,21 @@
    type: 'image' | 'video'   src: file path   poster: thumbnail for videos   home: true = shown on the home page (keep 5) */
 const GALLERY=[
  {type:'image',src:'gallery/GymInterface.jpeg',title:'OutSide View',home:true},
- {type:'video',src:'gallery/Video1.mp4',poster:'gallery/video1.png',title:'Training session',home:true},
+ {type:'video',src:'gallery/Video1.mp4',poster:'gallery/Video1.png',title:'Training session',home:true},
  {type:'image',src:'gallery/image1.jpeg',title:'Cardio floor',home:true},
- {type:'video',src:'gallery/Video2.mp4',poster:'gallery/video2.png',title:'Floor tour',home:true},
+ {type:'video',src:'gallery/Video2.mp4',poster:'gallery/Video2.png',title:'Floor tour',home:true},
  {type:'image',src:'gallery/photo-3.jpg',title:'Squat racks',home:true},
  {type:'image',src:'gallery/photo-4.jpg',title:'Functional area'},
- {type:'video',src:'gallery/Video-3.mp4',poster:'gallery/video-3.jpg',title:'Heavy lifts'},
+ {type:'video',src:'gallery/Video-3.mp4',poster:'gallery/Video-3.jpg',title:'Heavy lifts'},
  {type:'image',src:'gallery/photo-5.jpg',title:'Dumbbell wall'},
  {type:'image',src:'gallery/photo-6.jpg',title:'Stretch corner'},
  {type:'image',src:'gallery/photo-7.jpg',title:'Cable machines'},
  {type:'image',src:'gallery/photo-8.jpg',title:'Battle ropes'},
  {type:'image',src:'gallery/photo-9.jpg',title:'Treadmill row'},
- {type:'video',src:'gallery/Video-4.mp4',poster:'gallery/video-4.jpg',title:'Workout flow'},
+ {type:'video',src:'gallery/Video-4.mp4',poster:'gallery/Video-4.jpg',title:'Workout flow'},
  {type:'image',src:'gallery/photo-10.jpg',title:'Bench press area'},
  {type:'image',src:'gallery/photo-11.jpg',title:'Leg press'},
- {type:'video',src:'gallery/Video-5.mp4',poster:'gallery/video-5.jpg',title:'Group class'},
+ {type:'video',src:'gallery/Video-5.mp4',poster:'gallery/Video-5.jpg',title:'Group class'},
  {type:'image',src:'gallery/photo-12.jpg',title:'Locker room'}
 ];
 (function(){
