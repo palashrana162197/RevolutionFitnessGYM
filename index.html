@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Revolution Fitness — Gym in Vadodara</title>
+<meta name="description" content="Revolution Fitness, Vadodara: proper equipment, on-site trainers, animated exercise guides, workout timers and a member portal.">
+<meta name="theme-color" content="#07080b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+<noscript><p style="padding:30px;text-align:center">Please enable JavaScript to use Revolution Fitness.</p></noscript>
+<div id="prog"></div><div id="gc"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#home" aria-label="Revolution Fitness home">
+    <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#c6ff3d"/><path d="M18.5 4 8 18h7l-2 10 11-15h-7z" fill="#06070a"/></svg>
+    <span>REVOLUTION</span><i>FITNESS</i>
+  </a>
+  <nav class="links" id="links">
+    <a href="#exercises">Exercises</a><a href="#programs">Programs</a><a href="#timer">Timer</a><a href="#tools">Tools</a><a href="#diet">Diet</a><a href="#plans">Plans</a><a href="#visit">Visit</a>
+  </nav>
+  <div class="nav-cta">
+    <button class="btn ghost sm" id="navAuth">Login</button>
+    <button class="btn primary sm" data-open-register>Join now</button>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <canvas id="fx"></canvas>
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="chips">
+        <span class="chip" id="openBadge"><i class="dot"></i><span>Checking hours…</span></span>
+        <span class="chip">★ 4.4 · 281 Google reviews</span>
+      </div>
+      <h1 class="split" aria-label="Forge your revolution">Forge your <em>revolution</em></h1>
+      <p class="lead">Proper equipment, helpful on-site trainers and a space that pushes you further. Learn every move with animated guides, train with built-in timers and track your progress in your member portal.</p>
+      <div class="cta">
+        <button class="btn primary lg mag" data-open-register>Join the revolution →</button>
+        <a class="btn ghost lg mag" href="#exercises">Explore exercises</a>
+      </div>
+      <div class="mini-stats">
+        <div><b data-count="16">0</b><span>animated exercise guides</span></div>
+        <div><b data-count="6">0</b><span>days open every week</span></div>
+        <div><b data-count="4.4" data-dec="1">0</b><span>Google rating</span></div>
+      </div>
+    </div>
+    <div class="stage" data-tilt>
+      <div class="ring"></div><div class="ring r2"></div>
+      <div class="card stage-card">
+        <div class="stage-top"><span class="chip sm" id="heroLabel">Bodyweight Squat</span><span class="rec"><i></i> LIVE DEMO</span></div>
+        <div class="hero-figs" id="heroFigs"></div>
+        <div class="stage-bottom">
+          <div class="ph">Current phase<b id="heroPhase">—</b></div>
+          <div class="hrep"><span id="heroReps">0</span><small>reps</small></div>
+        </div>
+      </div>
+      <div class="card float f1"><svg class="heart" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.2C1 8 3.3 4.5 7 4.5c2 0 3.6 1 5 3 1.4-2 3-3 5-3 3.7 0 6 3.500 4.500 7.300C19.500 16.400 12 21 12 21z"/></svg><span><b id="bpm">128</b> bpm</span></div>
+      <div class="card float f2"><span style="color:var(--lime)">●</span> Trainer tip: brace your core</div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="mq-row" id="mq"></div></div>
+
+<!-- WHY -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Why Revolution</span><h2>Built for people who <em>show up</em></h2><p>Rated 4.4 by 281 Google reviewers. Here is what members say they like most, and the tools we've added around it.</p></div>
+    <div class="stats">
+      <div class="card stat rv"><b data-count="4.4" data-dec="1">0</b><span>Google rating</span></div>
+      <div class="card stat rv" style="--d:80ms"><b data-count="281">0</b><span>Google reviews</span></div>
+      <div class="card stat rv" style="--d:160ms"><b data-count="16">0</b><span>guided exercises</span></div>
+      <div class="card stat rv" style="--d:240ms"><b data-count="6">0</b><span>days open a week</span></div>
+    </div>
+    <div class="bento" id="bento"></div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="sec" id="team">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Owner &amp; trainers</span><h2>Meet the <em>coaches</em></h2><p>Guided by our founder and four dedicated floor trainers — here to spot your lifts, refine your form and keep you consistent.</p></div>
+    <div class="team-grid">
+      <article class="member owner rv" tabindex="0">
+        <div class="avatar-wrap">
+          <span class="avatar-orbit" aria-hidden="true"></span>
+          <span class="avatar-ring" aria-hidden="true"></span>
+          <div class="avatar-img"><img src="images/owner.jpg" alt="Rajveer Patel — Owner &amp; Head Coach" loading="lazy"></div>
+          <span class="role-pill">Owner</span>
+        </div>
+        <div class="member-info">
+          <h3>Rajveer Patel</h3>
+          <span class="member-spec">Founder &amp; Head Coach</span>
+          <p class="member-bio">10+ yrs coaching lifters in Vadodara; built Revolution around proper gear and real floor coaching.</p>
+        </div>
+      </article>
+
+      <article class="member rv" style="--d:70ms" tabindex="0">
+        <div class="avatar-wrap">
+          <span class="avatar-orbit" aria-hidden="true"></span>
+          <span class="avatar-ring" aria-hidden="true"></span>
+          <div class="avatar-img"><img src="images/trainer-1.svg" alt="Aarav Mehta — Strength Trainer" loading="lazy"></div>
+          <span class="role-pill">Trainer</span>
+        </div>
+        <div class="member-info">
+          <h3>Aarav Mehta</h3>
+          <span class="member-spec">Strength &amp; Conditioning</span>
+          <p class="member-bio">Specialises in compound barbell form, hypertrophy splits and safe progressive overload.</p>
+        </div>
+      </article>
+
+      <article class="member rv" style="--d:140ms" tabindex="0">
+        <div class="avatar-wrap">
+          <span class="avatar-orbit" aria-hidden="true"></span>
+          <span class="avatar-ring" aria-hidden="true"></span>
+          <div class="avatar-img"><img src="images/trainer-2.jpg" alt="Priya Nair — HIIT &amp; Fat Loss Coach" loading="lazy"></div>
+          <span class="role-pill">Trainer</span>
+        </div>
+        <div class="member-info">
+          <h3>Priya Nair</h3>
+          <span class="member-spec">HIIT &amp; Fat Loss</span>
+          <p class="member-bio">Leads high-energy circuits, core conditioning and sustainable stamina building.</p>
+        </div>
+      </article>
+
+      <article class="member rv" style="--d:210ms" tabindex="0">
+        <div class="avatar-wrap">
+          <span class="avatar-orbit" aria-hidden="true"></span>
+          <span class="avatar-ring" aria-hidden="true"></span>
+          <div class="avatar-img"><img src="images/trainer-3.svg" alt="Vikram Solanki — Functional &amp; Mobility Trainer" loading="lazy"></div>
+          <span class="role-pill">Trainer</span>
+        </div>
+        <div class="member-info">
+          <h3>Vikram Solanki</h3>
+          <span class="member-spec">Functional &amp; Mobility</span>
+          <p class="member-bio">Focuses on posture, kettlebell mechanics and pain-free joint range of motion.</p>
+        </div>
+      </article>
+
+      <article class="member rv" style="--d:280ms" tabindex="0">
+        <div class="avatar-wrap">
+          <span class="avatar-orbit" aria-hidden="true"></span>
+          <span class="avatar-ring" aria-hidden="true"></span>
+          <div class="avatar-img"><img src="images/trainer-4.jpg" alt="Kabir Shah — Transformation &amp; Nutrition Coach" loading="lazy"></div>
+          <span class="role-pill">Trainer</span>
+        </div>
+        <div class="member-info">
+          <h3>Kabir Shah</h3>
+          <span class="member-spec">Nutrition &amp; Recomp</span>
+          <p class="member-bio">Helps beginners pair structured gym routines with practical Indian meal planning.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Gym gallery</span><h2>Inside the <em>gym</em></h2><p>A look at our floor, equipment and training sessions.</p></div>
+    <div class="gal-grid" id="galGrid"></div>
+    <div class="gal-more rv"><a class="btn primary lg" href="gallery.html">View more</a></div>
+  </div>
+</section>
+
+<!-- EXERCISES -->
+<section class="sec" id="exercises">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Exercise library</span><h2>Move it <em>right</em></h2><p>Tap any exercise to watch the animated trainer, read the step-by-step guide, then run a guided set with rep counting and rest timers.</p></div>
+    <div class="toolbar rv">
+      <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="exSearch" type="search" placeholder="Search exercises or muscles…" aria-label="Search exercises"></label>
+      <div class="chips-row" id="catChips"></div>
+    </div>
+    <div class="ex-grid" id="exGrid"></div>
+    <p class="empty" id="exEmpty" hidden>No exercises match that search.</p>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="sec" id="programs">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Ready-made routines</span><h2>Pick your <em>path</em></h2><p>Each routine walks you through its exercises one by one: demo, guided sets, rests, then straight on to the next move.</p></div>
+    <div class="prog-grid" id="progGrid"></div>
+  </div>
+</section>
+
+<!-- TIMER -->
+<section class="sec" id="timer">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Workout timers</span><h2>Beat the <em>clock</em></h2><p>Interval timer for HIIT and circuits, a quick rest timer between sets, and a stopwatch with laps. Beeps tell you when to switch, so you never have to look at the screen.</p></div>
+    <div class="timer-grid">
+      <div class="card tcard rv">
+        <div class="tabs" id="tTabs"><button class="on" data-m="interval">Interval</button><button data-m="rest">Rest</button><button data-m="stopwatch">Stopwatch</button></div>
+        <div class="t-display">
+          <svg viewBox="0 0 200 200"><circle class="tb" cx="100" cy="100" r="90"/><circle class="tf" id="tRing" cx="100" cy="100" r="90"/></svg>
+          <div class="td"><small id="tPhase">READY</small><b id="tBig">00:40</b><span id="tRound">Round 1 of 8</span></div>
+        </div>
+        <div class="t-btns">
+          <button class="btn primary" id="tStart">Start</button>
+          <button class="btn ghost" id="tReset">Reset</button>
+          <button class="btn ghost" id="tLap" hidden>Lap</button>
+          <button class="icon" id="tSound" aria-label="Toggle sound"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16 9a4 4 0 010 6M18.500 6.500a8 8 0 010 11"/></svg></button>
+        </div>
+      </div>
+      <div class="card tset rv" style="--d:100ms">
+        <div id="pInterval">
+          <div class="presets" id="presets"></div>
+          <div class="stp-row" id="tSteppers"></div>
+          <p class="note">Tip: Tabata = 20s work / 10s rest × 8 rounds. Adjust anything with the + and − buttons.</p>
+        </div>
+        <div id="pRest" hidden>
+          <div class="presets" id="restChips"></div>
+          <p class="note">Pick a rest length, press Start, and the timer beeps three times before it ends. Typical rest: 30–60s for light sets, 2–3 min for heavy lifts.</p>
+        </div>
+        <div id="pSW" hidden>
+          <p class="note" style="margin:0">Press Start, then Lap to mark splits, for example each round of a circuit.</p>
+          <ul class="laps" id="laps"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="sec" id="tools">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Know your numbers</span><h2>Smart <em>basics</em></h2><p>Quick estimates to set a starting point. Your trainer can fine-tune them with you.</p></div>
+    <div class="tools">
+      <form class="card tool rv" id="bmiForm" novalidate>
+        <h3>BMI &amp; calorie calculator</h3>
+        <div class="f2">
+          <label class="fld">Height (cm)<input name="h" type="number" min="100" max="230" placeholder="170" required></label>
+          <label class="fld">Weight (kg)<input name="w" type="number" min="25" max="300" placeholder="68" required></label>
+          <label class="fld">Age<input name="a" type="number" min="13" max="90" placeholder="25" required></label>
+          <label class="fld">Gender<select name="g"><option value="m">Male</option><option value="f">Female</option></select></label>
+          <label class="fld">Activity<select name="act"><option value="1.2">Mostly sitting</option><option value="1.375" selected>Light (1–3 days)</option><option value="1.55">Moderate (3–5 days)</option><option value="1.725">Very active (6–7 days)</option></select></label>
+          <label class="fld">Goal<select name="goal"><option value="-400">Lose fat</option><option value="0" selected>Maintain</option><option value="300">Build muscle</option></select></label>
+        </div>
+        <button class="btn primary" style="margin-top:18px" type="submit">Calculate</button>
+        <div class="res" id="bmiRes"></div>
+      </form>
+      <div class="card tool rv" style="--d:100ms">
+        <h3>Gym-day checklist</h3>
+        <ul class="lst" style="gap:12px;font-size:15px">
+          <li>Warm up for 5–8 minutes: light cardio plus dynamic stretches.</li>
+          <li>Start with your biggest lifts while you're fresh.</li>
+          <li>Rest 30–60s between light sets and 2–3 min between heavy ones.</li>
+          <li>Drink water through the session and eat protein afterwards.</li>
+          <li>Ask our on-site trainers whenever a movement feels unsure.</li>
+          <li>Sleep 7–9 hours. Muscles grow while you rest.</li>
+        </ul>
+        <p class="note">Estimates only (Mifflin-St Jeor). Not medical advice. Check with a doctor before starting a new programme if you have any health condition.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIET -->
+<section class="sec" id="diet">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Nutrition &amp; hydration</span><h2>Fuel your <em>training</em></h2><p>Pick your day, goal and preference to see exact meal timings, food quantities in grams and ml, and your timed water schedule.</p></div>
+    <div class="diet-bar rv">
+      <div class="chips-row" id="dietDays" aria-label="Select day of the week"></div>
+      <div class="diet-opts">
+        <div class="chips-row" id="dietGoals" aria-label="Select nutrition goal"></div>
+        <div class="chips-row" id="dietPrefs" aria-label="Select diet preference"></div>
+      </div>
+    </div>
+    <div class="diet-grid">
+      <aside class="card diet-side rv" id="dietSide"></aside>
+      <div class="diet-meals rv" style="--d:80ms" id="dietMeals"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANS -->
+<section class="sec" id="plans">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Membership</span><h2>Choose your <em>commitment</em></h2><p>Sample pricing shown here. Confirm current fees at the front desk.</p></div>
+    <div class="plans" id="planGrid"></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Google reviews</span><h2>Members <em>talk</em></h2></div>
+    <div class="rev-top rv">
+      <div class="score" data-count="4.4" data-dec="1">0</div>
+      <div><div class="stars" id="stars">★★★★★<i>★★★★★</i></div><p style="color:var(--mut);margin-top:6px">Based on 281 Google reviews</p><a class="btn ghost sm" style="margin-top:14px" target="_blank" rel="noopener" id="rateLink">Rate &amp; review on Google</a></div>
+    </div>
+    <div class="revs">
+      <div class="card rv-c rv"><span class="q">“</span><p>Good gym with proper equipments and trainer.</p><small>Google reviewer</small></div>
+      <div class="card rv-c rv" style="--d:100ms"><span class="q">“</span><p>An excellent gym with the best equipment and an extremely helpful staff.</p><small>Google reviewer</small></div>
+      <div class="card rv-c rv" style="--d:200ms"><span class="q">“</span><p>Little bit of small but overall good place.</p><small>Google reviewer</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="sec" id="visit">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Visit us</span><h2>Come <em>train</em></h2></div>
+    <div class="visit">
+      <div class="card vcard rv">
+        <div class="map" aria-hidden="true">
+          <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice"><rect class="blk" x="20" y="20" width="110" height="60" rx="8"/><rect class="blk" x="160" y="30" width="90" height="50" rx="8"/><rect class="blk" x="280" y="18" width="100" height="70" rx="8"/><rect class="blk" x="30" y="130" width="90" height="70" rx="8"/><rect class="blk" x="170" y="140" width="110" height="60" rx="8"/><rect class="blk" x="310" y="125" width="70" height="80" rx="8"/>
+            <path class="road m" d="M0 108 C120 96 200 120 400 98"/><path class="road" d="M146 0 C150 70 140 150 150 225"/><path class="road" d="M296 0 C290 80 300 150 292 225"/><path class="road" d="M0 40 L400 52"/></svg>
+          <div class="pin"></div><div class="map-tag">Revolution Fitness</div>
+        </div>
+        <h3>Address</h3>
+        <p class="addr" id="addr"></p>
+        <div class="v-btns"><a class="btn primary" id="callBtn">Call</a><a class="btn ghost" id="dirBtn" target="_blank" rel="noopener">Directions</a><button class="btn ghost" id="shareBtn">Share</button></div>
+      </div>
+      <div style="display:grid;gap:20px">
+        <div class="card vcard rv" style="--d:100ms"><h3>Opening hours</h3><ul class="hours" id="hours"></ul></div>
+        <div class="card vcard rv" style="--d:180ms"><h3>Popular times <small style="color:var(--mut);font-weight:400;font-size:12px">(sample data)</small></h3><div class="pop-days" id="popDays"></div><div class="bars" id="bars"></div><div class="bars-l"><span>5 AM</span><span>11 AM</span><span>5 PM</span><span>10 PM</span></div><p class="note" id="popNote"></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<footer class="site-footer" id="footer">
+  <div class="foot-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="#home" aria-label="Revolution Fitness home">
+          <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#c6ff3d"/><path d="M18.5 4 8 18h7l-2 10 11-15h-7z" fill="#06070a"/></svg>
+          <span>REVOLUTION</span><i>FITNESS</i>
+        </a>
+
+        <p class="foot-desc">Proper equipment, helpful on-site trainers, animated exercise guides and built-in timers — built for people who show up.</p>
+
+        <div class="foot-badges">
+          <a class="chip sm" href="#reviews">★ 4.4 · 281 Google reviews</a>
+          <span class="chip sm">Mon–Sat · 5 AM – 10 PM</span>
+        </div>
+
+        <div class="foot-cta">
+          <button class="btn primary sm" type="button" data-open-register>Join now →</button>
+          <a class="btn ghost sm" href="#visit">Visit gym</a>
+
+          <!-- Instagram Button -->
+          <a
+            class="instagram-footer-btn"
+            href="https://www.instagram.com/revolutionfitness_official?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw=="
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Follow Revolution Fitness on Instagram"
+          >
+            <svg class="instagram-footer-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"
+                    stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="4"
+                      stroke="currentColor" stroke-width="2"/>
+              <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+            </svg>
+            <span>Instagram</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="foot-col">
+        <h4>Training</h4>
+        <ul>
+          <li><a href="#why">Why Revolution</a></li>
+          <li><a href="#exercises">Exercise library</a></li>
+          <li><a href="#programs">Guided routines</a></li>
+          <li><a href="#timer">Workout timers</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>Gym &amp; Tools</h4>
+        <ul>
+          <li><a href="#tools">BMI &amp; calorie tool</a></li>
+          <li><a href="#plans">Membership plans</a></li>
+          <li><a href="#reviews">Google reviews</a></li>
+          <li><button type="button" data-open-register>Member portal</button></li>
+        </ul>
+      </div>
+
+      <div class="foot-col foot-contact">
+        <h4>Find us</h4>
+        <div class="foot-info">
+          <div class="foot-row">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.3-6-10.5a6 6 0 1112 0C18 15.7 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg>
+            <span id="footAddr"></span>
+          </div>
+
+          <div class="foot-row">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+            <a href="tel:+918849289434">088492 89434</a>
+          </div>
+
+          <div class="foot-row">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span>Mon–Sat: 5:00 AM – 10:00 PM<br>Sunday: Closed</span>
+          </div>
+        </div>
+
+        <div class="foot-actions">
+          <a class="foot-ext" href="https://www.google.com/maps/search/?api=1&amp;query=Revolution%20Fitness%2C%20Prayosha%20Square%2C%20Dhaval%20Char%20Rasta%2C%20Vadodara%20390006" target="_blank" rel="noopener">Directions ↗</a>
+          <a class="foot-ext" href="#home">Back to top ↑</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <p>© <span id="yr"></span> Revolution Fitness · Vadodara, Gujarat</p>
+      <p class="foot-tagline">Forge your <span>revolution</span></p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- EXERCISE MODAL -->
+<div class="modal" id="exModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Exercise guide">
+  <div class="modal-bg" data-close></div>
+  <div class="modal-card">
+    <button class="x" data-close aria-label="Close">×</button>
+    <div class="m-grid">
+      <div class="m-stage">
+        <div class="routine-bar" id="routineBar" hidden></div>
+        <div class="m-svgwrap"><svg class="fig" id="mFig"></svg><div class="m-phase" id="mPhase">—</div><div class="m-reps"><b id="mReps">0</b><span>reps</span></div></div>
+        <div class="m-ctl">
+          <button class="icon" id="mPlay" aria-label="Play or pause demo"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+          <div class="chips-row" id="mSpeed"><button class="fchip" data-s=".5">0.5×</button><button class="fchip on" data-s="1">1×</button><button class="fchip" data-s="1.5">1.5×</button></div>
+          <span class="sp"></span>
+          <button class="icon" id="mFav" aria-label="Save to favourites"><svg viewBox="0 0 24 24"><path d="M12 21s-7.500-4.600-9.500-9.200C1 8 3.300 4.500 7 4.500c2 0 3.600 1 5 3 1.400-2 3-3 5-3 3.700 0 6 3.500 4.500 7.300C19.500 16.400 12 21 12 21z"/></svg></button>
+        </div>
+        <div class="guide" id="guide" data-s="idle">
+          <div class="guide-top">
+            <div class="ringbox"><svg viewBox="0 0 120 120"><circle class="rb" cx="60" cy="60" r="52"/><circle class="rf" id="gRing" cx="60" cy="60" r="52"/></svg><div class="rc"><b id="gBig">Ready</b><small id="gSub">Set 1 of 3</small></div></div>
+            <div class="g-set" id="gSet"></div>
+          </div>
+          <div class="g-btns">
+            <button class="btn primary" id="gStart">Start guided set</button>
+            <button class="btn ghost" id="gPause" hidden>Pause</button>
+            <button class="btn ghost" id="gSkip" hidden>Skip rest</button>
+            <button class="btn ghost" id="gStop" hidden>Stop</button>
+            <button class="btn primary" id="gNext" hidden>Next exercise →</button>
+          </div>
+          <div class="pips" id="gPips"></div>
+          <p class="hint" id="gHint"></p>
+        </div>
+      </div>
+      <div class="m-info" id="mInfo"></div>
+    </div>
+  </div>
+</div>
+
+<!-- MEMBER PORTAL -->
+<div class="portal" id="portal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Member portal">
+  <div class="portal-bg" data-pclose></div>
+  <div class="portal-card">
+    <button class="x" data-pclose aria-label="Close">×</button>
+    <aside class="p-side">
+      <svg class="fig" id="pFig" style="width:100%;max-width:300px"></svg>
+      <h3>Join the<br>revolution</h3>
+      <ul><li>Animated guides for every exercise</li><li>Save favourite moves</li><li>Log workouts and see your week</li><li>Digital member card</li></ul>
+    </aside>
+    <section class="p-main">
+      <div id="authView">
+        <div class="tabs big" id="aTabs" data-t="login"><i class="slider"></i><button class="on" data-t="login" type="button">Login</button><button data-t="register" type="button">Register</button></div>
+        <form class="form" id="loginForm" novalidate>
+          <h2>Welcome back</h2><p class="sub">Log in to see your progress and saved exercises.</p>
+          <label class="fld">Email<input name="email" type="email" autocomplete="email" placeholder="you@example.com"><em class="err"></em></label>
+          <label class="fld">Password<span class="pw"><input name="password" type="password" autocomplete="current-password" placeholder="Your password"><button type="button" data-show>Show</button></span><em class="err"></em></label>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><label class="chk"><input type="checkbox" name="remember" checked> Remember me</label><a href="#" class="link" id="forgot">Forgot password?</a></div>
+          <p class="form-msg" id="loginMsg"></p>
+          <button class="btn primary lg" type="submit">Log in</button>
+          <p class="note" style="margin:0;text-align:center">New here? <a href="#" class="link" data-tabgo="register">Create an account</a></p>
+        </form>
+        <form class="form" id="regForm" novalidate hidden>
+          <h2>Create account</h2><p class="sub">Takes under a minute.</p>
+          <label class="fld">Full name<input name="name" autocomplete="name" placeholder="Your name"><em class="err"></em></label>
+          <div class="row">
+            <label class="fld">Email<input name="email" type="email" autocomplete="email" placeholder="you@example.com"><em class="err"></em></label>
+            <label class="fld">Mobile<input name="phone" type="tel" autocomplete="tel" placeholder="98765 43210"><em class="err"></em></label>
+          </div>
+          <label class="fld">Main goal<select name="goal"><option>Lose weight</option><option>Build muscle</option><option>Get stronger</option><option>Stay active</option></select></label>
+          <div class="row">
+            <label class="fld">Password<span class="pw"><input name="password" type="password" autocomplete="new-password" placeholder="Min 8 characters"><button type="button" data-show>Show</button></span><span class="meter" id="meter"><i></i><i></i><i></i><i></i></span><em class="err"></em></label>
+            <label class="fld">Confirm password<input name="confirm" type="password" autocomplete="new-password" placeholder="Repeat password"><em class="err"></em></label>
+          </div>
+          <div><div class="fld" style="margin-bottom:8px">Membership interest</div><div class="plan-pick" id="planPick"></div></div>
+          <label class="chk"><input type="checkbox" name="terms"> <span>I agree to follow gym rules and accept that my details are saved on this device for this demo portal.</span></label>
+          <em class="err" id="termsErr" style="color:var(--red);font-size:12px;font-style:normal"></em>
+          <p class="form-msg" id="regMsg"></p>
+          <button class="btn primary lg" type="submit">Create my account</button>
+          <p class="note" style="margin:0;text-align:center">Already a member? <a href="#" class="link" data-tabgo="login">Log in</a></p>
+        </form>
+      </div>
+      <div id="dashView" hidden></div>
+    </section>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/rig.js"></script>
+<script src="js/exercises.js"></script>
+<script src="js/figure.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/workout.js"></script>
+<script src="js/timer.js"></script>
+<script src="js/diet.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/effects.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#192030"/>
+      <stop offset="65%" stop-color="#0b0e15"/>
+      <stop offset="100%" stop-color="#06070a"/>
+    </radialGradient>
+    <radialGradient id="limeGlow" cx="22%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#c6ff3d" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#c6ff3d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyGlow" cx="82%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#29e0ff" stop-opacity=".24"/>
+      <stop offset="100%" stop-color="#29e0ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c88c68"/>
+      <stop offset="100%" stop-color="#9c6344"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c202a"/>
+      <stop offset="100%" stop-color="#0d0f15"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <g opacity=".18" stroke="#fff" stroke-width="4" fill="none">
+    <line x1="40" y1="150" x2="360" y2="150"/>
+    <rect x="65" y="112" width="16" height="76" rx="4" fill="#2a3040"/>
+    <rect x="85" y="122" width="12" height="56" rx="3" fill="#2a3040"/>
+    <rect x="319" y="112" width="16" height="76" rx="4" fill="#2a3040"/>
+    <rect x="303" y="122" width="12" height="56" rx="3" fill="#2a3040"/>
+  </g>
+  <rect width="400" height="400" fill="url(#limeGlow)"/>
+  <rect width="400" height="400" fill="url(#cyGlow)"/>
+  <!-- Shoulders & athletic tank -->
+  <path d="M52 400 C60 302 104 268 156 260 L244 260 C296 268 340 302 348 400 Z" fill="url(#skin)"/>
+  <path d="M114 400 L122 276 C140 266 154 263 162 262 C176 294 224 294 238 262 C246 263 260 266 278 276 L286 400 Z" fill="url(#shirt)"/>
+  <path d="M122 276 C140 266 154 263 162 262 C176 294 224 294 238 262" fill="none" stroke="#c6ff3d" stroke-width="2.5" opacity=".75"/>
+  <!-- Neck -->
+  <path d="M168 205 L168 266 C182 280 218 280 232 266 L232 205 Z" fill="url(#skin)"/>
+  <!-- Ears -->
+  <ellipse cx="144" cy="158" rx="10" ry="18" fill="#a86e4e"/>
+  <ellipse cx="256" cy="158" rx="10" ry="18" fill="#a86e4e"/>
+  <!-- Head -->
+  <path d="M146 135 C146 86 254 86 254 135 L252 178 C250 212 224 234 200 234 C176 234 150 212 148 178 Z" fill="url(#skin)"/>
+  <!-- Beard stubble -->
+  <path d="M149 172 C152 210 176 234 200 234 C224 234 248 210 251 172 C244 192 228 208 200 208 C172 208 156 192 149 172 Z" fill="#181b22" opacity=".48"/>
+  <!-- Hair -->
+  <path d="M144 142 C140 94 166 72 202 72 C238 72 260 96 256 142 C250 118 232 106 200 106 C168 106 150 118 144 142 Z" fill="#12141a"/>
+  <!-- Brows & eyes -->
+  <path d="M164 138 Q178 132 190 137" fill="none" stroke="#181b22" stroke-width="4" stroke-linecap="round"/>
+  <path d="M210 137 Q222 132 236 138" fill="none" stroke="#181b22" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="177" cy="150" r="4.5" fill="#14161c"/>
+  <circle cx="223" cy="150" r="4.5" fill="#14161c"/>
+  <!-- Nose & confident smile -->
+  <path d="M200 148 L196 174 L205 176" fill="none" stroke="#854f34" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M182 192 Q200 204 218 192" fill="none" stroke="#f3f5f7" stroke-width="4" stroke-linecap="round"/>
+</svg>
